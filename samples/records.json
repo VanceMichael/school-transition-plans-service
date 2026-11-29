@@ -1,0 +1,188 @@
+{
+  "children": [
+    {
+      "id": "C1",
+      "guardian": "H1",
+      "original": "旧校甲",
+      "requiredSupport": "个别辅导"
+    },
+    {
+      "id": "C2",
+      "guardian": "H2",
+      "original": "旧校甲",
+      "requiredSupport": "个别辅导"
+    },
+    {
+      "id": "C3",
+      "guardian": "H3",
+      "original": "旧校甲",
+      "requiredSupport": null
+    }
+  ],
+  "school_slots": [
+    {
+      "id": "S1",
+      "school": "东小学",
+      "kind": "primary",
+      "detail": "课堂",
+      "start": 540,
+      "end": 600,
+      "capacity": 2
+    },
+    {
+      "id": "S2",
+      "school": "西中心",
+      "kind": "support",
+      "detail": "个别辅导",
+      "start": 640,
+      "end": 685,
+      "capacity": 1
+    },
+    {
+      "id": "S3",
+      "school": "南中心",
+      "kind": "support",
+      "detail": "个别辅导",
+      "start": 650,
+      "end": 695,
+      "capacity": 1
+    },
+    {
+      "id": "S4",
+      "school": "旧校甲",
+      "kind": "support",
+      "detail": "个别辅导",
+      "start": 640,
+      "end": 685,
+      "capacity": 2
+    },
+    {
+      "id": "S5",
+      "school": "旧校甲",
+      "kind": "primary",
+      "detail": "临时课",
+      "start": 540,
+      "end": 600,
+      "capacity": 2
+    }
+  ],
+  "preferences": [
+    {
+      "id": "P1",
+      "child": "C1",
+      "primary": "S1",
+      "preferred": "S2",
+      "expires": 470
+    },
+    {
+      "id": "P2",
+      "child": "C2",
+      "primary": "S1",
+      "preferred": "S2",
+      "expires": 470
+    },
+    {
+      "id": "P3",
+      "child": "C2",
+      "primary": "S1",
+      "preferred": "S3",
+      "expires": 485
+    }
+  ],
+  "permissions": [
+    {
+      "id": "A1",
+      "child": "C1",
+      "school": "东小学",
+      "scope": "教育支持摘要",
+      "event": "grant",
+      "at": 427
+    },
+    {
+      "id": "A2",
+      "child": "C1",
+      "school": "西中心",
+      "scope": "时段适配摘要",
+      "event": "grant",
+      "at": 429
+    },
+    {
+      "id": "A3",
+      "child": "C2",
+      "school": "西中心",
+      "scope": "时段适配摘要",
+      "event": "grant",
+      "at": 431
+    },
+    {
+      "id": "A4",
+      "child": "C1",
+      "school": "西中心",
+      "scope": "时段适配摘要",
+      "event": "revoke",
+      "at": 695
+    }
+  ],
+  "school_messages": [
+    {
+      "id": "F1",
+      "child": "C1",
+      "slot": "S1",
+      "kind": "registrationAccepted",
+      "actual": 550,
+      "received": 560
+    },
+    {
+      "id": "F2",
+      "child": "C1",
+      "slot": "S4",
+      "kind": "supportAttended",
+      "actual": 653,
+      "received": 715
+    },
+    {
+      "id": "F3",
+      "child": "C1",
+      "slot": "S2",
+      "kind": "takeoverConfirmed",
+      "actual": 660,
+      "received": 671
+    },
+    {
+      "id": "F4",
+      "child": "C2",
+      "slot": "S5",
+      "kind": "classAttended",
+      "actual": 555,
+      "received": 557
+    },
+    {
+      "id": "F5",
+      "child": "C2",
+      "slot": "S3",
+      "kind": "supportSlotChanged",
+      "actual": 630,
+      "received": 638
+    }
+  ],
+  "guardian_attempts": [
+    {
+      "id": "G1",
+      "preference": "P1",
+      "kind": "accept",
+      "at": 464
+    },
+    {
+      "id": "G2",
+      "preference": "P2",
+      "kind": "accept",
+      "at": 464
+    },
+    {
+      "id": "G3",
+      "preference": "P3",
+      "kind": "accept",
+      "at": 482
+    }
+  ]
+}

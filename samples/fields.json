@@ -1,0 +1,46 @@
+{
+  "children": {
+    "id": "text",
+    "guardian": "text",
+    "original": "text",
+    "requiredSupport": "text"
+  },
+  "school_slots": {
+    "id": "text",
+    "school": "text",
+    "kind": "text",
+    "detail": "text",
+    "start": "int",
+    "end": "int",
+    "capacity": "int"
+  },
+  "preferences": {
+    "id": "text",
+    "child": "@children",
+    "primary": "@school_slots",
+    "preferred": "@school_slots",
+    "expires": "int"
+  },
+  "permissions": {
+    "id": "text",
+    "child": "@children",
+    "school": "text",
+    "scope": "text",
+    "event": "text",
+    "at": "int"
+  },
+  "school_messages": {
+    "id": "text",
+    "child": "@children",
+    "slot": "@school_slots",
+    "kind": "text",
+    "actual": "int",
+    "received": "int"
+  },
+  "guardian_attempts": {
+    "id": "text",
+    "preference": "@preferences",
+    "kind": "text",
+    "at": "int"
+  }
+}
